@@ -6,7 +6,7 @@
 (API DOMAIN)/
 
 ### Supported methods
-GET*, POST*
+GET\*, POST\*
 
 ### Variables
 None
