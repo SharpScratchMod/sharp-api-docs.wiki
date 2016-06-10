@@ -21,6 +21,7 @@ None
 ### GET Output
 ```json
 {
+    "id": 1,
     "username": "Mrcomputer1",
     "aboutme": "I am awesome person",
     "whatimdoing": "Being awesome",
