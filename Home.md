@@ -14,3 +14,14 @@ Gets Information
 
 ## POST Requests
 Sets information
+
+## Limiting output
+The GET variables `limit` and `offset`
+
+Limit's default is `5`
+
+Offset's default is `0`
+
+Limit: limits how much is shown
+
+Offset: where does the API start looking, 0 is newest
