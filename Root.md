@@ -14,8 +14,8 @@ None
 ### Output
 ```json
 {
-    "website": "http://sharpscratchmod.cf",
-    "api": "http://api.sharpscratchmod.cf",
-    "email": ""
+    "website": "https://sharpscratchmod.cf",
+    "api": "https://api.sharpscratchmod.cf",
+    "email": "help@sharpscratchmod.cf"
 }
 ```
